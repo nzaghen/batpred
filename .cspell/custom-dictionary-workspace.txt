@@ -69,11 +69,14 @@ badcreated
 badexpiry
 badjson
 Basepath
+batchargepower
+batdischargepower
 bathighcap
 Batpred
 battemperature
 batteri
 batteryb
+batterys
 batusecap
 beforeunload
 benchid
@@ -319,6 +322,7 @@ getaddrinfo
 getaffinity
 getall
 getattr
+getdata
 getframe
 getmembers
 getpid
@@ -647,6 +651,7 @@ predbat
 predbatsolcast
 predbatt
 predheat
+preinfo
 preseed
 preseeded
 prevs
@@ -932,6 +937,7 @@ worktrees
 writeonly
 wrongsha
 WRONLY
+wsmaitian
 wwxxabcdefyyzz
 x1
 xaxis
